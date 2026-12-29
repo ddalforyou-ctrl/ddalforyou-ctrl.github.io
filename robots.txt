@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ddalforyou-ctrl.github.io/car-cleaning-master/sitemap.xml
+Sitemap: https://ddalforyou-ctrl.github.io/onhee-beauty/sitemap.xml
